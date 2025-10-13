@@ -1,0 +1,42 @@
+audioread==3.0.1
+blinker==1.9.0
+certifi==2025.10.5
+cffi==2.0.0
+charset-normalizer==3.4.3
+click==8.3.0
+colorama==0.4.6
+decorator==5.2.1
+filelock @ file:///C:/b/abs_758187j281/croot/filelock_1744281404850/work
+Flask==3.1.2
+fsspec==2025.9.0
+gmpy2 @ file:///C:/b/abs_d8ki0o0h97/croot/gmpy2_1738085498525/work
+gunicorn==23.0.0
+idna==3.11
+itsdangerous==2.2.0
+Jinja2 @ file:///C:/b/abs_920kup4e6u/croot/jinja2_1741711580669/work
+joblib==1.5.2
+lazy_loader==0.4
+librosa==0.11.0
+llvmlite==0.45.1
+MarkupSafe @ file:///C:/b/abs_a0ma7ge0jc/croot/markupsafe_1738584052792/work
+mpmath @ file:///C:/b/abs_7833jrbiox/croot/mpmath_1690848321154/work
+msgpack==1.1.2
+networkx @ file:///C:/b/abs_b054htfn9t/croot/networkx_1737043671910/work
+numba==0.62.1
+numpy==2.2.6
+packaging==25.0
+platformdirs==4.5.0
+pooch==1.8.2
+pycparser==2.23
+PyYAML @ file:///C:/b/abs_14xkfs39bx/croot/pyyaml_1728657968772/work
+requests==2.32.5
+scikit-learn==1.7.2
+scipy==1.15.3
+soundfile==0.13.1
+soxr==1.0.0
+sympy==1.13.1
+threadpoolctl==3.6.0
+torch==2.5.1
+typing_extensions @ file:///C:/b/abs_ecq8gc0vbm/croot/typing_extensions_1756281142218/work
+urllib3==2.5.0
+Werkzeug==3.1.3
